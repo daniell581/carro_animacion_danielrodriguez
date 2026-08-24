@@ -1,0 +1,40 @@
+#fondo{
+    position:absolute;
+    width: 1280px;
+    height: 720px;
+    background-image: url(../img/fondo.png);
+    top:0px;
+    left:0px;
+}
+#chasis{
+     position:absolute;
+    width: 257px;
+    height: 212px;
+    background-image: url(../img/chasis.png);
+    top: 400px;
+    left:250px;
+}
+#luces{
+     position:absolute;
+    width: 50px;
+    height: 52px;
+    background-image: url(../img/luz.png);
+    top: 370px;
+    left:400px;
+}
+#platon{
+     position:absolute;
+    width: 244px;
+    height: 244px;
+    background-image: url(../img/mecanismo.png);
+    top: 445px;
+    left:425px;
+}
+#llanta1{
+     position:absolute;
+    width: 104px;
+    height: 111px;
+    background-image: url(../img/rueda.png);
+    top: 535px;
+    left:298px;
+}
